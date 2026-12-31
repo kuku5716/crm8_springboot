@@ -8,5 +8,6 @@
 </head>
 <body>
 	<h1>스프링부트 끼얏호우</h1>
+	<h1>서버로부터 전달된 데이터: ${formatted} ${strDate}</h1>
 </body>
 </html>
